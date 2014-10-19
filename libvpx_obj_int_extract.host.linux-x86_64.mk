@@ -195,8 +195,9 @@ LOCAL_LDFLAGS_Release := \
 	-pthread \
 	-fPIC
 
+LOCAL_GYP_LIBS :=
 
-LOCAL_LDFLAGS := $(LOCAL_LDFLAGS_$(GYP_CONFIGURATION))
+LOCAL_LDFLAGS := $(LOCAL_LDFLAGS_$(GYP_CONFIGURATION)) $(LOCAL_GYP_LIBS)
 ### Set directly by aosp_build_settings.
 LOCAL_CLANG := true
 
