@@ -121,6 +121,7 @@ LOCAL_SRC_FILES := \
 	third_party/libvpx/source/libvpx/vp9/encoder/vp9_aq_complexity.c \
 	third_party/libvpx/source/libvpx/vp9/encoder/vp9_aq_cyclicrefresh.c \
 	third_party/libvpx/source/libvpx/vp9/encoder/vp9_aq_variance.c \
+	third_party/libvpx/source/libvpx/vp9/encoder/vp9_avg.c \
 	third_party/libvpx/source/libvpx/vp9/encoder/vp9_bitstream.c \
 	third_party/libvpx/source/libvpx/vp9/encoder/vp9_context_tree.c \
 	third_party/libvpx/source/libvpx/vp9/encoder/vp9_cost.c \
